@@ -1,0 +1,26 @@
+Atue como **Coordenador deste projeto** e assuma a continuidade a partir do estado atual do repositório (NÃO recrie do zero e NÃO apague o que já existe).
+
+### 1. Regras e Travas de Execução
+- **Fonte de verdade:** Respeite o `AGENTS.md` / `CLAUDE.md` do projeto e a skill `gestao-de-projetos` (sem criar padrão paralelo).
+- **Autonomia com exceção explícita:** Tire apenas dúvidas bloqueantes agora na Fase 1. Após minha aprovação única do plano, execute os PRs em sequência sem pausas para confirmação — parando **apenas** se esbarrar na lista fechada (apagar dados, Mercado Livre, dinheiro, senha, publicar) ou em erro bloqueante após 3 tentativas.
+- **Pronto único (DoD):** Nenhum PR fecha sem: testes passando, print/validação de frontend via `agent-browser` (Vercel Labs), atualização da Central e resumo + `git diff` pronto para auditoria em passada única (Codex para código).
+
+### 2. Escopo de Versões (V1 com variações já definidas)
+O produto é simples e começa diretamente na **V1.0.0**, respeitando as definições já existentes no projeto para as 3 variações:
+- **V1 — Basic** (conforme já definido nos documentos/arquivos do projeto).
+- **V1 — Pro** (conforme já definido nos documentos/arquivos do projeto).
+- **V1 — Premium** (conforme já definido nos documentos/arquivos do projeto).
+
+### 3. Fase 1 — Auditoria Rápida e Planejamento (NÃO codifique ainda)
+1. Leia os documentos e o código já criados neste projeto e resuma: o que já funciona, o que já está especificado para `Basic`, `Pro` e `Premium`, o que está pendente e o que precisa ser ajustado.
+2. **Não refaça descoberta do que já está definido** — pergunte apenas se encontrar conflito ou lacuna real que impeça o planejamento.
+3. Use o fluxo `superpowers` (`brainstorming` → `writing-plans`) para desenhar:
+   - **`SPRINTS.md` / Roadmap de V e PRs:** Mapa completo do Planejamento ao Release Estável, quebrado em **1 branch / 1 PR por tarefa**, marcando claramente a qual variação da V1 (`Basic`, `Pro`, `Premium`) cada PR pertence.
+   - **Central de Acompanhamento do Projeto:** Crie/atualize a Central integrada à `gestao-de-projetos` (com `status.json` refletindo versão atual, PR ativo, status de cada etapa, testes e desvios).
+   - **Orquestração:** Indique onde fará sentido usar `subagent-driven-development` e `dispatching-parallel-agents` para acelerar PRs independentes.
+
+### 4. Entrega desta rodada
+Me entregue apenas:
+1. O diagnóstico do estado atual (incluindo o mapeamento do que você encontrou de `Basic`, `Pro` e `Premium`).
+2. Eventuais dúvidas bloqueantes (somente se houver lacuna/conflito).
+3. O plano completo de **V e PRs** + a estrutura da **Central de Acompanhamento** aguardando meu "APROVADO" para iniciar a execução autônoma.
